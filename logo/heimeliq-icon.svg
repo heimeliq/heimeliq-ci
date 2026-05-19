@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+  heimeliQ Icon (Bildmarke) — © Bastian Menningen
+  Der Name "heimeliQ" und das heimeliQ-Logo sind geschützt
+  (Urheberrecht § 2 UrhG, Unternehmenskennzeichen § 5 MarkenG, UWG § 4).
+  Nutzung nur gemäß Marken-Nutzungsrichtlinie:
+  https://github.com/heimeliq/heimeliq-ci/blob/main/TRADEMARK.md
+  Kontakt: info@heimeliq.de
+-->
+<svg
+   width="100"
+   height="100"
+   viewBox="0 0 100 100"
+   version="1.1"
+   id="heimeliq-icon"
+   inkscape:version="1.4.3 (unknown)"
+   sodipodi0:docname="heimeliq-icon.svg"
+   sodipodi:docname="heimeliq-icon.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:sodipodi0="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd">
+  <title id="title-trademark">heimeliQ Icon</title>
+  <desc id="desc-trademark">Bildmarke des Projekts heimeliQ. Der Name "heimeliQ" und das Logo sind geschützt (Urheberrecht, Unternehmenskennzeichen, UWG). Nutzung gemäß Marken-Nutzungsrichtlinie: https://github.com/heimeliq/heimeliq-ci/blob/main/TRADEMARK.md — Kontakt: info@heimeliq.de</desc>
+  <metadata id="metadata-trademark">
+    <rdf:RDF
+       xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+       xmlns:cc="http://creativecommons.org/ns#"
+       xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <cc:Work rdf:about="">
+        <dc:title>heimeliQ Icon</dc:title>
+        <dc:creator><cc:Agent><dc:title>Bastian Menningen</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>heimeliQ</dc:title></cc:Agent></dc:publisher>
+        <dc:rights><cc:Agent><dc:title>© Bastian Menningen. Name "heimeliQ" und heimeliQ-Logo sind geschützt (Urheberrecht, Unternehmenskennzeichen, UWG). Nutzung gemäß Marken-Nutzungsrichtlinie (TRADEMARK.md). Kontakt: info@heimeliq.de</dc:title></cc:Agent></dc:rights>
+        <dc:source>https://github.com/heimeliq/heimeliq-ci</dc:source>
+        <dc:relation>https://github.com/heimeliq/heimeliq-ci/blob/main/TRADEMARK.md</dc:relation>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="5.6568542"
+     inkscape:cx="46.845824"
+     inkscape:cy="42.426407"
+     inkscape:window-width="2268"
+     inkscape:window-height="1350"
+     inkscape:window-x="1583"
+     inkscape:window-y="4"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer5"
+     showguides="true" />
+  <sodipodi0:namedview
+     id="namedview"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="true"
+     inkscape:zoom="4"
+     inkscape:cx="50"
+     inkscape:cy="50">
+    <inkscape:grid
+       type="xygrid"
+       id="grid"
+       spacingx="1"
+       spacingy="1" />
+  </sodipodi0:namedview>
+  <defs
+     id="defs">
+    <style
+       id="style-stroke">
+      .heimeliq-stroke {
+        fill: none;
+        stroke: #3D4A3B;
+        stroke-width: 4.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     id="layer5"
+     inkscape:label="Hintergrund">
+    <rect
+       style="fill:#f5f1e8;stroke-width:3.48216;stroke-dasharray:none;paint-order:markers stroke fill;fill-opacity:1"
+       id="rect2"
+       width="100"
+       height="100"
+       x="0"
+       y="0"
+       ry="0.61224484"
+       inkscape:label="Papier" />
+  </g>
+  <g
+     id="layer-shelf"
+     inkscape:label="Regal"
+     inkscape:groupmode="layer">
+    <line
+       class="heimeliq-stroke"
+       x1="15"
+       y1="20"
+       x2="85"
+       y2="20"
+       id="shelf-top" />
+    <line
+       class="heimeliq-stroke"
+       x1="15"
+       y1="80"
+       x2="85"
+       y2="80"
+       id="shelf-bottom" />
+    <line
+       class="heimeliq-stroke"
+       x1="18"
+       y1="15"
+       x2="18"
+       y2="85"
+       id="shelf-left" />
+    <line
+       class="heimeliq-stroke"
+       x1="82"
+       y1="15"
+       x2="82"
+       y2="85"
+       id="shelf-right" />
+  </g>
+  <g
+     id="layer-books-standing"
+     inkscape:label="Stehende Buecher"
+     inkscape:groupmode="layer">
+    <rect
+       class="heimeliq-stroke"
+       x="26"
+       y="36"
+       width="12.451327"
+       height="43.823009"
+       id="book-1"
+       style="stroke-width:4.5;stroke-dasharray:none" />
+    <rect
+       class="heimeliq-stroke"
+       x="39.199116"
+       y="26.707964"
+       width="9"
+       height="53.292038"
+       id="book-2"
+       style="stroke-width:4.5;stroke-dasharray:none" />
+    <rect
+       class="heimeliq-stroke"
+       x="48.987988"
+       y="46.755447"
+       width="11.628181"
+       height="33.236961"
+       id="book-3" />
+  </g>
+  <g
+     id="layer-book-leaning"
+     inkscape:label="Lehnendes Buch"
+     inkscape:groupmode="layer">
+    <!-- Echtes Rechteck, 28 Grad aus der Senkrechten gekippt.
+         A (unten links) sitzt an Buch 3 (x=59), leicht abgehoben (y=76.24)
+         B (unten rechts) liegt auf dem Boden (y=80)
+         C (oben rechts) lehnt an der rechten Innenwand (x=82)
+         D (oben links) schwebt frei -->
+    <rect
+       class="heimeliq-stroke"
+       x="57.401867"
+       y="40.587341"
+       width="7.1605973"
+       height="48.399521"
+       id="rect1"
+       transform="rotate(-8.1210593)"
+       style="stroke-width:4.5;stroke-dasharray:none"
+       inkscape:label="book-leaning" />
+  </g>
+</svg>

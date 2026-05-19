@@ -1,0 +1,62 @@
+heimeliQ-CI
+
+Inhalte dieses Repositories — also Texte, Farbpalette, Schrift-Konfiguration, Layout-Hinweise und Dokumentation — stehen unter
+
+    Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+    https://creativecommons.org/licenses/by-sa/4.0/
+
+Copyright 2026 Bastian Menningen
+
+
+AUSGENOMMEN VON DIESER LIZENZ
+=============================
+
+(1) Der Name "heimeliQ" und das heimeliQ-Logo.
+
+    Diese sind weder unter CC BY-SA 4.0 lizenziert noch in irgendeiner
+    anderen Form freigegeben. Ihre Verwendung richtet sich ausschließlich
+    nach der Trademark-Nutzungsrichtlinie in TRADEMARK.md.
+
+    Insbesondere umfasst dies:
+      - logo/heimeliq-icon.svg
+      - logo/heimeliq-icon-inverse.svg
+      - logo/heimeliq-logo.svg
+      - logo/heimeliq-logo-inverse.svg
+      - alle abgeleiteten Exporte (PNG, ICO etc.) dieser Dateien
+      - die Wortmarke "heimeliQ" in jeder Schreibweise
+
+(2) Die im Ordner fonts/ enthaltenen Schriftdateien.
+
+    Diese stehen unter der SIL Open Font License 1.1.
+    Die jeweiligen Originallizenzen liegen in den Unterordnern:
+      - fonts/source-serif-4/OFL.txt
+      - fonts/ibm-plex-sans/OFL.txt
+      - fonts/ibm-plex-mono/OFL.txt
+
+(3) Skripte und Build-Hilfswerkzeuge.
+
+    Skripte in diesem Repository (insbesondere logo/export.py) stehen
+    unter der MIT-Lizenz:
+
+    The MIT License (MIT)
+
+    Copyright (c) 2026 Bastian Menningen
+
+    Permission is hereby granted, free of charge, to any person obtaining
+    a copy of this software and associated documentation files (the
+    "Software"), to deal in the Software without restriction, including
+    without limitation the rights to use, copy, modify, merge, publish,
+    distribute, sublicense, and/or sell copies of the Software, and to
+    permit persons to whom the Software is furnished to do so, subject to
+    the following conditions:
+
+    The above copyright notice and this permission notice shall be
+    included in all copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+    EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+    MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+    IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+    CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+    TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+    SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
