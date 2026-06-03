@@ -1,4 +1,4 @@
-# heimeliQ-Logo
+# heimeliq-Logo
 
 ## Dateien
 
@@ -40,4 +40,4 @@ Re-Generierung der Exports per `python3 export.py` (benötigt `inkscape` und `ex
 
 Dieses Logo ist **nicht** unter der CC-BY-SA-Lizenz des restlichen Repositories freigegeben. Nutzungsregeln stehen in [`../TRADEMARK.md`](../TRADEMARK.md).
 
-Kurz: Du darfst das Logo unverändert verwenden, um auf heimeliQ zu verweisen oder zu verlinken. Du darfst es nicht für eigene Möbel-, Werkstatt- oder Plattformprojekte nutzen, auch nicht in abgewandelter Form.
+Kurz: Du darfst das Logo unverändert verwenden, um auf heimeliq zu verweisen oder zu verlinken. Du darfst es nicht für eigene Möbel-, Werkstatt- oder Plattformprojekte nutzen, auch nicht in abgewandelter Form.

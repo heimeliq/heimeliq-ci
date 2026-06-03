@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export heimeliQ SVG logos to PNG variants with trademark metadata.
+"""Export heimeliq SVG logos to PNG variants with trademark metadata.
 
 Erzeugt für jede der vier Quell-SVGs (heimeliq-{icon,logo}{,-inverse}.svg)
 PNG-Exporte in mehreren Größen und schreibt die Marken-/Urheberinformationen
@@ -28,9 +28,9 @@ ICON_SIZES = [32, 64, 128, 256, 512]
 LOGO_SIZES = [440, 880, 1760]
 
 TM_AUTHOR = 'Bastian Menningen'
-TM_COPYRIGHT = '© Bastian Menningen — Name "heimeliQ" und heimeliQ-Logo sind geschützt'
+TM_COPYRIGHT = '© Bastian Menningen — Name "heimeliq" und heimeliq-Logo sind geschützt'
 TM_DESCRIPTION = (
-    'Marke und Logo des Projekts heimeliQ. Nutzung gemäß '
+    'Marke und Logo des Projekts heimeliq. Nutzung gemäß '
     'Marken-Nutzungsrichtlinie: '
     'https://github.com/heimeliq/heimeliq-ci/blob/main/TRADEMARK.md — '
     'Kontakt: info@heimeliq.de'
@@ -89,7 +89,7 @@ def write_metadata(png_path, title):
 
 def export_set(src_svg, prefix, sizes, kind_label):
     """Export PNGs at all sizes from a single SVG source."""
-    title = f'heimeliQ {kind_label}'
+    title = f'heimeliq {kind_label}'
     for size in sizes:
         png_path = os.path.join(DST, f'{prefix}_{size}.png')
         export_png(src_svg, png_path, size)

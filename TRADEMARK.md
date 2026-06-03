@@ -1,35 +1,35 @@
 # Marken-Nutzungsrichtlinie
 
-Diese Richtlinie regelt, wie der Name **heimeliQ** und das **heimeliQ-Logo** verwendet werden dürfen.
+Diese Richtlinie regelt, wie der Name **heimeliq** und das **heimeliq-Logo** verwendet werden dürfen.
 
-Der Code, die Texte und die Möbel-Dokumentation von heimeliQ sind Open Source. Der Name und das Logo sind es **nicht**. Sie identifizieren das Projekt und seine Werkstatt. Würde jeder sie frei verwenden dürfen, könnte niemand mehr unterscheiden, welche Möbel und welche Dokumentation tatsächlich von heimeliQ stammen.
+Der Code, die Texte und die Möbel-Dokumentation von heimeliq sind Open Source. Der Name und das Logo sind es **nicht**. Sie identifizieren das Projekt und seine Werkstatt. Würde jeder sie frei verwenden dürfen, könnte niemand mehr unterscheiden, welche Möbel und welche Dokumentation tatsächlich von heimeliq stammen.
 
 ---
 
 ## Was du darfst (ohne Rückfrage)
 
-**Auf heimeliQ verweisen.** Du darfst Name und Logo nutzen, um über heimeliQ zu sprechen, das Projekt zu verlinken oder darauf hinzuweisen, dass deine eigene Arbeit auf heimeliQ-Plänen basiert. Beispiele:
+**Auf heimeliq verweisen.** Du darfst Name und Logo nutzen, um über heimeliq zu sprechen, das Projekt zu verlinken oder darauf hinzuweisen, dass deine eigene Arbeit auf heimeliq-Plänen basiert. Beispiele:
 
-- „Diese Werkbank habe ich nach den Plänen von heimeliQ gebaut."
-- Ein Blogartikel, ein Forenbeitrag, ein Video über heimeliQ mit Logo im Bild.
-- Ein Link auf heimeliq.de mit dem heimeliQ-Schriftzug als Linktext oder dem Logo als Linkbild.
+- „Diese Werkbank habe ich nach den Plänen von heimeliq gebaut."
+- Ein Blogartikel, ein Forenbeitrag, ein Video über heimeliq mit Logo im Bild.
+- Ein Link auf heimeliq.de mit dem heimeliq-Schriftzug als Linktext oder dem Logo als Linkbild.
 - Akademische, journalistische oder dokumentarische Verwendung.
 
-**Möbel nach heimeliQ-Plänen bauen.** Die Möbel-Repositories stehen unter CERN-OHL-S-2.0. Du darfst sie für dich, für Kunden, für Freunde bauen — auch kommerziell. Du darfst dabei sagen, dass das Möbel nach einem heimeliQ-Plan gebaut wurde.
+**Möbel nach heimeliq-Plänen bauen.** Die Möbel-Repositories stehen unter CERN-OHL-S-2.0. Du darfst sie für dich, für Kunden, für Freunde bauen — auch kommerziell. Du darfst dabei sagen, dass das Möbel nach einem heimeliq-Plan gebaut wurde.
 
-**Das Logo unverändert in originaler Form** zeigen, wenn du auf heimeliQ verweist.
+**Das Logo unverändert in originaler Form** zeigen, wenn du auf heimeliq verweist.
 
 ---
 
 ## Was du nicht darfst
 
-**Ein eigenes Möbel-, Werkstatt- oder Plattform-Projekt unter dem Namen oder Logo von heimeliQ betreiben.** Auch nicht in Abwandlungen wie „heimeli-Q", „Heimelique", „heimeliq.shop" oder mit verändertem Logo. Wer ein eigenes Projekt aus heimeliQ-Inhalten ableiten will (Fork), braucht einen eigenen Namen und ein eigenes Logo.
+**Ein eigenes Möbel-, Werkstatt- oder Plattform-Projekt unter dem Namen oder Logo von heimeliq betreiben.** Auch nicht in Abwandlungen wie „heimeli-Q", „Heimelique", „heimeliq.shop" oder mit verändertem Logo. Wer ein eigenes Projekt aus heimeliq-Inhalten ableiten will (Fork), braucht einen eigenen Namen und ein eigenes Logo.
 
-**Den Eindruck erwecken, du oder dein Angebot sei mit heimeliQ verbunden, wenn das nicht stimmt.** Keine „Powered by heimeliQ"-Aussagen ohne Vereinbarung, keine Auflistung als Partner oder angeschlossene Werkstatt ohne Zustimmung.
+**Den Eindruck erwecken, du oder dein Angebot sei mit heimeliq verbunden, wenn das nicht stimmt.** Keine „Powered by heimeliq"-Aussagen ohne Vereinbarung, keine Auflistung als Partner oder angeschlossene Werkstatt ohne Zustimmung.
 
 **Das Logo verändern.** Keine Farbänderungen außerhalb der definierten Varianten (Reetgrün auf Papier oder Papier auf Reetgrün), keine Verzerrung, keine Kombination mit anderen Logos, keine Hinzufügung von Text im Logo selbst.
 
-**Das Logo oder den Namen für Waren oder Dienstleistungen verwenden, die nicht von heimeliQ stammen.** Keine T-Shirts, Tassen, Sticker, Domains, Social-Media-Profile, App-Namen mit heimeliQ-Bezug ohne ausdrückliche Erlaubnis.
+**Das Logo oder den Namen für Waren oder Dienstleistungen verwenden, die nicht von heimeliq stammen.** Keine T-Shirts, Tassen, Sticker, Domains, Social-Media-Profile, App-Namen mit heimeliq-Bezug ohne ausdrückliche Erlaubnis.
 
 ---
 
@@ -41,12 +41,12 @@ Wenn du eine Verwendung planst, die hier nicht eindeutig geregelt ist — frag e
 
 ## Rechtlicher Hinweis
 
-Der Name *heimeliQ* und das heimeliQ-Logo sind derzeit **nicht** als eingetragene Marke geschützt. Eine Eintragung beim Deutschen Patent- und Markenamt ist geplant.
+Der Name *heimeliq* und das heimeliq-Logo sind derzeit **nicht** als eingetragene Marke geschützt. Eine Eintragung beim Deutschen Patent- und Markenamt ist geplant.
 
 Auch ohne Eintragung bestehen Schutzrechte:
 
 - **Urheberrecht** am Logo als Werk (§ 2 UrhG).
-- **Unternehmenskennzeichen** für den Namen heimeliQ im geschäftlichen Verkehr (§ 5 MarkenG).
+- **Unternehmenskennzeichen** für den Namen heimeliq im geschäftlichen Verkehr (§ 5 MarkenG).
 - **Wettbewerbsrechtlicher Schutz** gegen Verwechslung und Rufausbeutung (§ 4 UWG).
 
 Diese Schutzrechte werden bei Verstößen geltend gemacht.
@@ -57,5 +57,5 @@ Diese Schutzrechte werden bei Verstößen geltend gemacht.
 
 Dieser Text steht unter CC BY-SA 4.0 und darf als Vorlage für andere Projekte verwendet werden.
 
-Inhaber der Rechte am Logo und am Namen heimeliQ:
+Inhaber der Rechte am Logo und am Namen heimeliq:
 Bastian Menningen · bastian@heimeliq.de

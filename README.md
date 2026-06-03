@@ -1,10 +1,10 @@
 # heimeliq-ci
 
-<img src="logo/heimeliq-logo.svg" width="440" alt="heimeliQ">
+<img src="logo/heimeliq-logo.svg" width="440" alt="heimeliq">
 
-Corporate Identity von heimeliQ. Schriften, Farben, Logo, Sprachregeln. Alles, was die Marke ausmacht, in einem Repository.
+Corporate Identity von heimeliq. Schriften, Farben, Logo, Sprachregeln. Alles, was die Marke ausmacht, in einem Repository.
 
-heimeliQ ist ein Open-Source-Möbelprojekt im ländlichen Raum. Möbel werden aus regionalen Naturmaterialien gebaut, vollständig dokumentiert und unter CERN-OHL-S-2.0 als Open-Source-Hardware veröffentlicht. Dieses Repository enthält die Markenidentität: nicht die Möbel selbst, sondern die Sprache, die Bilder und die Zeichen, mit denen die Marke auftritt.
+heimeliq ist ein Open-Source-Möbelprojekt im ländlichen Raum. Möbel werden aus regionalen Naturmaterialien gebaut, vollständig dokumentiert und unter CERN-OHL-S-2.0 als Open-Source-Hardware veröffentlicht. Dieses Repository enthält die Markenidentität: nicht die Möbel selbst, sondern die Sprache, die Bilder und die Zeichen, mit denen die Marke auftritt.
 
 ---
 
@@ -28,7 +28,7 @@ Ruhig, konkret, gelegentlich warm. Zeigen statt behaupten: konkrete Materialanga
 
 ## Bildwelt
 
-Drei Räume, in denen heimeliQ fotografiert wird:
+Drei Räume, in denen heimeliq fotografiert wird:
 
 - **Werkstatt** – Möbel im Bau, Werkzeug, Späne. Nicht inszeniert sauber, nicht romantisch dreckig.
 - **Material** – Detailaufnahmen von Maserung, Verbindungen, Holzscharnieren. Stückliste in Bildern.
@@ -86,7 +86,7 @@ Erdige Palette, getragen von einer ruhigen Grundfarbe. Funktioniert neben Holzfo
 
 ## Logo
 
-Wortmarke „heimeliQ" in Source Serif 4 (Schnitt 500) plus Bildelement: ein quadratisches Regal mit drei stehenden Büchern; ein viertes lehnt mit der unteren rechten Ecke auf dem Regalboden und der oberen rechten Ecke an der rechten Innenwand. Die stehenden Bücher zeigen Konstruktion; das lehnende Buch zeigt, dass das Regal benutzt wird. Witz im Inhalt, nicht im Möbel.
+Wortmarke „heimeliq" in Source Serif 4 (Schnitt 500) plus Bildelement: ein quadratisches Regal mit drei stehenden Büchern; ein viertes lehnt mit der unteren rechten Ecke auf dem Regalboden und der oberen rechten Ecke an der rechten Innenwand. Die stehenden Bücher zeigen Konstruktion; das lehnende Buch zeigt, dass das Regal benutzt wird. Witz im Inhalt, nicht im Möbel.
 
 In Reetgrün `#3D4A3B` auf Papier `#F5F1E8`, alternativ invers (Papier auf Reetgrün). Bildelement allein dient für quadratische Formate (Favicon, Avatar, App-Icon).
 
@@ -144,6 +144,6 @@ heimeliq-ci/
 - Source Serif 4 – Copyright 2014–2023 Adobe ([adobe-fonts/source-serif](https://github.com/adobe-fonts/source-serif))
 - IBM Plex Sans / Mono – Copyright 2017 IBM Corp. ([IBM/plex](https://github.com/IBM/plex))
 
-**Name „heimeliQ" und Logo** sind **nicht** unter CC BY-SA freigegeben. Ihre Nutzung richtet sich nach der [Trademark-Richtlinie](TRADEMARK.md). Kurz: Verweisen ja, eigene Projekte unter dem Namen oder Logo nein.
+**Name „heimeliq" und Logo** sind **nicht** unter CC BY-SA freigegeben. Ihre Nutzung richtet sich nach der [Trademark-Richtlinie](TRADEMARK.md). Kurz: Verweisen ja, eigene Projekte unter dem Namen oder Logo nein.
 
 Volltext der Bestimmungen: [`LICENSE`](LICENSE), [`TRADEMARK.md`](TRADEMARK.md).

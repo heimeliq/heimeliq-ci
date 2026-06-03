@@ -1,4 +1,4 @@
-heimeliQ-CI
+heimeliq-CI
 
 Inhalte dieses Repositories — also Texte, Farbpalette, Schrift-Konfiguration, Layout-Hinweise und Dokumentation — stehen unter
 
@@ -11,7 +11,7 @@ Copyright 2026 Bastian Menningen
 AUSGENOMMEN VON DIESER LIZENZ
 =============================
 
-(1) Der Name "heimeliQ" und das heimeliQ-Logo.
+(1) Der Name "heimeliq" und das heimeliq-Logo.
 
     Diese sind weder unter CC BY-SA 4.0 lizenziert noch in irgendeiner
     anderen Form freigegeben. Ihre Verwendung richtet sich ausschließlich
@@ -23,7 +23,7 @@ AUSGENOMMEN VON DIESER LIZENZ
       - logo/heimeliq-logo.svg
       - logo/heimeliq-logo-inverse.svg
       - alle abgeleiteten Exporte (PNG, ICO etc.) dieser Dateien
-      - die Wortmarke "heimeliQ" in jeder Schreibweise
+      - die Wortmarke "heimeliq" in jeder Schreibweise
 
 (2) Die im Ordner fonts/ enthaltenen Schriftdateien.
 

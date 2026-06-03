@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
+
 <!--
-  heimeliQ Logo — © Bastian Menningen
-  Der Name "heimeliQ" und das heimeliQ-Logo sind geschützt
+  heimeliq Logo — © Bastian Menningen
+  Der Name "heimeliq" und das heimeliq-Logo sind geschützt
   (Urheberrecht § 2 UrhG, Unternehmenskennzeichen § 5 MarkenG, UWG § 4).
   Nutzung nur gemäß Marken-Nutzungsrichtlinie:
   https://github.com/heimeliq/heimeliq-ci/blob/main/TRADEMARK.md
@@ -24,14 +25,14 @@
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg"><title
-     id="title-trademark">heimeliQ Logo</title><desc
-     id="desc-trademark">Marke und Logo des Projekts heimeliQ. Der Name "heimeliQ" und das Logo sind geschützt (Urheberrecht, Unternehmenskennzeichen, UWG). Nutzung gemäß Marken-Nutzungsrichtlinie: https://github.com/heimeliq/heimeliq-ci/blob/main/TRADEMARK.md — Kontakt: info@heimeliq.de</desc><metadata
-     id="metadata-trademark"><rdf:RDF
-       xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-       xmlns:cc="http://creativecommons.org/ns#"
-       xmlns:dc="http://purl.org/dc/elements/1.1/"><cc:Work
-         rdf:about=""><dc:title>heimeliQ Logo</dc:title><dc:creator><cc:Agent><dc:title>Bastian Menningen</dc:title></cc:Agent></dc:creator><dc:publisher><cc:Agent><dc:title>heimeliQ</dc:title></cc:Agent></dc:publisher><dc:rights><cc:Agent><dc:title>© Bastian Menningen. Name "heimeliQ" und heimeliQ-Logo sind geschützt (Urheberrecht, Unternehmenskennzeichen, UWG). Nutzung gemäß Marken-Nutzungsrichtlinie (TRADEMARK.md). Kontakt: info@heimeliq.de</dc:title></cc:Agent></dc:rights><dc:source>https://github.com/heimeliq/heimeliq-ci</dc:source><dc:relation>https://github.com/heimeliq/heimeliq-ci/blob/main/TRADEMARK.md</dc:relation></cc:Work></rdf:RDF></metadata><sodipodi:namedview
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"><title
+     id="title-trademark">heimeliq Logo</title><desc
+     id="desc-trademark">Marke und Logo des Projekts heimeliq. Der Name &quot;heimeliq&quot; und das Logo sind geschützt (Urheberrecht, Unternehmenskennzeichen, UWG). Nutzung gemäß Marken-Nutzungsrichtlinie: https://github.com/heimeliq/heimeliq-ci/blob/main/TRADEMARK.md — Kontakt: info@heimeliq.de</desc><metadata
+     id="metadata-trademark"><rdf:RDF><cc:Work
+         rdf:about=""><dc:title>heimeliq Logo</dc:title><dc:creator><cc:Agent><dc:title>Bastian Menningen</dc:title></cc:Agent></dc:creator><dc:publisher><cc:Agent><dc:title>heimeliq</dc:title></cc:Agent></dc:publisher><dc:rights><cc:Agent><dc:title>© Bastian Menningen. Name &quot;heimeliq&quot; und heimeliq-Logo sind geschützt (Urheberrecht, Unternehmenskennzeichen, UWG). Nutzung gemäß Marken-Nutzungsrichtlinie (TRADEMARK.md). Kontakt: info@heimeliq.de</dc:title></cc:Agent></dc:rights><dc:source>https://github.com/heimeliq/heimeliq-ci</dc:source><dc:relation>https://github.com/heimeliq/heimeliq-ci/blob/main/TRADEMARK.md</dc:relation></cc:Work></rdf:RDF></metadata><sodipodi:namedview
      id="namedview1"
      pagecolor="#505050"
      bordercolor="#eeeeee"
@@ -41,16 +42,16 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#505050"
      inkscape:document-units="mm"
-     inkscape:zoom="0.71181884"
-     inkscape:cx="727.01082"
-     inkscape:cy="328.73533"
+     inkscape:zoom="0.50333193"
+     inkscape:cx="473.84238"
+     inkscape:cy="335.76253"
      inkscape:window-width="2273"
      inkscape:window-height="1350"
      inkscape:window-x="1583"
      inkscape:window-y="4"
      inkscape:window-maximized="0"
-     inkscape:current-layer="layer1"
-     showguides="true"><sodipodi:guide
+     inkscape:current-layer="layer3"
+     showguides="false"><sodipodi:guide
        position="130.69314,116.563"
        orientation="0,-1"
        id="guide8"
@@ -62,6 +63,30 @@
        position="104.01803,118.1536"
        orientation="1,0"
        id="guide10"
+       inkscape:locked="false" /><sodipodi:guide
+       position="349.35191,86.088635"
+       orientation="1,0"
+       id="guide3"
+       inkscape:locked="false" /><sodipodi:guide
+       position="343.07946,82.650407"
+       orientation="1,0"
+       id="guide4"
+       inkscape:locked="false" /><sodipodi:guide
+       position="389.6814,83.231189"
+       orientation="1,0"
+       id="guide5"
+       inkscape:locked="false" /><sodipodi:guide
+       position="383.71096,82.16255"
+       orientation="1,0"
+       id="guide6"
+       inkscape:locked="false" /><sodipodi:guide
+       position="377.29515,39.044024"
+       orientation="1,0"
+       id="guide7"
+       inkscape:locked="false" /><sodipodi:guide
+       position="358.69088,71.220621"
+       orientation="1,0"
+       id="guide11"
        inkscape:locked="false" /></sodipodi:namedview><defs
      id="defs1"><style
        id="style-stroke">
@@ -103,8 +128,9 @@
      inkscape:label="BG"
      inkscape:groupmode="layer"
      id="layer1"
-     style="display:inline"><rect
-       style="fill:#f5f1e8;stroke-width:1.25898;paint-order:markers stroke fill;fill-opacity:1"
+     style="display:inline"
+     sodipodi:insensitive="true"><rect
+       style="fill:#f5f1e8;fill-opacity:1;stroke-width:1.25898;paint-order:markers stroke fill"
        id="rect1"
        width="440"
        height="170"
@@ -115,16 +141,21 @@
      id="layer3"
      inkscape:label="Wortmarke"><text
        xml:space="preserve"
-       style="font-size:74.0833px;font-family:'Source Serif 4';-inkscape-font-specification:'Source Serif 4, ';letter-spacing:-0.79375px;writing-mode:lr-tb;direction:ltr;fill:#ffffff;stroke-width:1.19062;paint-order:markers stroke fill"
-       x="117.08715"
+       style="font-size:74.0833px;font-family:'Source Serif 4';-inkscape-font-specification:'Source Serif 4, ';letter-spacing:-0.79375px;writing-mode:lr-tb;direction:ltr;display:none;fill:#ffffff;stroke-width:1.19062;paint-order:markers stroke fill"
+       x="117.45885"
        y="108.4077"
        id="text1"
-       inkscape:label="heimeliQ"><tspan
+       inkscape:label="heimeliq"><tspan
          sodipodi:role="line"
          id="tspan1"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:74.0833px;font-family:'Source Serif 4 36pt';-inkscape-font-specification:'Source Serif 4 36pt';letter-spacing:-0.79375px;fill:#3d4a3b;fill-opacity:1;stroke-width:1.19062"
-         x="117.08715"
-         y="108.4077">heimeliQ</tspan></text></g><g
+         x="117.45885"
+         y="108.4077">heimeliq</tspan></text><path
+       style="font-size:74.0833px;font-family:'Source Serif 4 36pt';-inkscape-font-specification:'Source Serif 4 36pt';letter-spacing:-0.79375px;display:inline;fill:#3d4a3b;stroke-width:1.19062;paint-order:markers stroke fill"
+       d="m 119.82951,108.4077 v -2.07433 l 7.70467,-1.25942 h 1.55574 l 7.26017,1.25942 v 2.07433 z m 5.334,0 q 0.14817,-1.70392 0.14817,-4.445 0.0741,-2.81516 0.0741,-5.778496 0.0741,-3.037415 0.0741,-5.40808 V 59.512723 L 119.4591,58.54964 v -2.000249 l 11.03841,-3.111498 0.81491,0.592666 -0.29633,12.223744 v 14.668493 l 0.14817,0.592667 v 11.260661 q 0,2.370665 0,5.40808 0.0741,2.963336 0.0741,5.778496 0.0741,2.74108 0.14817,4.445 z m 16.89099,0 v -2.07433 l 7.70466,-1.25942 h 1.55575 l 7.26017,1.25942 v 2.07433 z m 5.25992,0 q 0.0741,-1.70392 0.0741,-4.445 0.0741,-2.81516 0.0741,-5.778496 0.0741,-3.037415 0.0741,-5.40808 v -6.51933 q 0,-4.963581 -1.40759,-6.815664 -1.40758,-1.852082 -4.66724,-1.852082 -1.778,0 -3.48192,0.592666 -1.70392,0.592666 -3.48191,1.777999 -1.778,1.11125 -3.77825,2.963332 l -1.03717,-2.148415 h 0.59267 q 1.70391,-2.074333 3.92641,-3.852332 2.29658,-1.777999 4.81542,-2.815165 2.59291,-1.11125 5.18583,-1.11125 4.51908,0 6.81566,2.963332 2.29658,2.963332 2.29658,9.927162 v 6.889747 q 0,2.370665 0,5.40808 0.0741,2.963336 0.14817,5.778496 0.0741,2.74108 0.14817,4.445 z m 32.24737,0.96308 q -4.81542,0 -8.51958,-2.07433 -3.70417,-2.14842 -5.7785,-6.07483 -2.07433,-4.000498 -2.07433,-9.556746 0,-5.63033 2.2225,-9.778995 2.2225,-4.222748 5.85258,-6.51933 3.70416,-2.370666 8.07508,-2.370666 3.70416,0 6.6675,1.629833 3.03741,1.629832 4.74133,4.667248 1.778,2.963331 1.778,7.186079 0,1.259417 -0.14817,2.296583 -0.0741,0.963083 -0.29633,1.703916 h -26.37366 v -2.518833 h 16.96508 q 2.59291,0 3.48191,-1.037166 0.889,-1.037166 0.889,-2.741082 0,-2.666998 -0.96308,-4.593164 -0.889,-1.926166 -2.667,-2.889249 -1.70392,-1.037166 -4.07458,-1.037166 -2.44475,0 -4.81542,1.481666 -2.37066,1.481666 -3.85233,4.815414 -1.48166,3.259665 -1.48166,8.667746 0,4.593165 1.48166,7.85283 1.48167,3.185582 4.14867,4.889502 2.74108,1.62983 6.29708,1.62983 3.48191,0 6.00074,-1.25942 2.59292,-1.25941 4.59317,-3.70416 l 1.3335,0.96308 q -1.3335,2.667 -3.25967,4.51908 -1.92616,1.85208 -4.44499,2.88925 -2.44475,0.96308 -5.7785,0.96308 z m 18.39385,-0.96308 v -2.07433 l 7.70466,-1.25942 h 1.55575 l 7.26017,1.25942 v 2.07433 z m 5.334,0 q 0.0741,-1.70392 0.0741,-4.445 0.0741,-2.81516 0.0741,-5.778496 0.0741,-3.037415 0.0741,-5.40808 v -3.407832 q 0,-3.111498 -0.0741,-5.185831 0,-2.074332 -0.14816,-4.296831 l -5.70442,-0.963083 v -1.926166 l 11.03841,-4.000498 0.889,0.66675 -0.22225,9.778995 v 9.334496 q 0,2.370665 0,5.40808 0.0741,2.963336 0.0741,5.778496 0.0741,2.74108 0.14816,4.445 z m 2.81516,-43.042396 q -1.92616,0 -3.25966,-1.185333 -1.3335,-1.259416 -1.3335,-3.259665 0,-1.926166 1.3335,-3.111499 1.3335,-1.259416 3.25966,-1.259416 1.92617,0 3.18558,1.259416 1.3335,1.185333 1.3335,3.111499 0,2.000249 -1.3335,3.259665 -1.25941,1.185333 -3.18558,1.185333 z m 12.61533,43.042396 v -2.07433 l 7.70467,-1.25942 h 1.55575 l 7.26016,1.25942 v 2.07433 z m 5.334,0 q 0.0741,-1.70392 0.0741,-4.445 0.0741,-2.81516 0.0741,-5.778496 0.0741,-3.037415 0.0741,-5.40808 v -3.481915 q 0,-2.074333 -0.0741,-3.630082 0,-1.555749 -0.0741,-2.889248 0,-1.407583 -0.0741,-2.889249 l -5.70441,-0.963083 v -1.926166 l 10.29758,-4.000498 0.889,0.66675 0.51858,7.926913 v 0.296333 10.890245 q 0,2.370665 0,5.40808 0.0741,2.963336 0.0741,5.778496 0.0741,2.74108 0.14817,4.445 z m 16.37241,0 v -2.07433 l 7.70466,-1.25942 h 1.55575 l 7.26017,1.25942 v 2.07433 z m 5.25991,0 q 0.14817,-1.70392 0.14817,-4.445 0.0741,-2.81516 0.0741,-5.778496 0.0741,-3.037415 0.0741,-5.40808 v -6.51933 q 0,-4.963581 -1.40759,-6.815664 -1.33349,-1.852082 -4.59316,-1.852082 -1.778,0 -3.48191,0.592666 -1.70392,0.592666 -3.40784,1.777999 -1.70391,1.11125 -3.70416,2.889249 l -0.96308,-1.926166 h 0.51858 q 1.70391,-2.148416 3.85233,-3.926415 2.14842,-1.852082 4.66725,-2.889248 2.59291,-1.11125 5.11175,-1.11125 4.59316,0 6.81566,2.963332 2.29658,2.963332 2.29658,9.927162 v 6.889747 q 0,2.370665 0,5.40808 0.0741,2.963336 0.14817,5.778496 0.0741,2.74108 0.14816,4.445 z m 16.4465,0 v -2.07433 l 7.63058,-1.25942 h 1.55574 l 7.33425,1.25942 v 2.07433 z m 5.25991,0 q 0.0741,-1.70392 0.14817,-4.445 0.0741,-2.81516 0.0741,-5.778496 0,-3.037415 0,-5.40808 V 86.18271 q 0,-5.037664 -1.40758,-6.815663 -1.40759,-1.777999 -4.66725,-1.777999 -1.62983,0 -3.33375,0.592666 -1.62983,0.518583 -3.40783,1.703916 -1.70392,1.111249 -3.70417,2.963332 l -1.18533,-1.852083 h 0.51859 q 1.77799,-2.370665 4.00049,-4.148664 2.2225,-1.852083 4.74133,-2.815166 2.51884,-1.037166 5.11175,-1.037166 4.445,0 6.74158,2.889249 2.37067,2.815165 2.37067,9.556745 v 7.334247 q 0,2.370665 0,5.40808 0.0741,2.963336 0.0741,5.778496 0.0741,2.74108 0.14817,4.445 z m 32.17331,0.96308 q -4.81541,0 -8.51958,-2.07433 -3.70416,-2.14842 -5.7785,-6.07483 -2.07433,-4.000498 -2.07433,-9.556746 0,-5.63033 2.2225,-9.778995 2.2225,-4.222748 5.85258,-6.51933 3.70417,-2.370666 8.07508,-2.370666 3.70417,0 6.6675,1.629833 3.03741,1.629832 4.74133,4.667248 1.778,2.963331 1.778,7.186079 0,1.259417 -0.14817,2.296583 -0.0741,0.963083 -0.29633,1.703916 h -26.37366 v -2.518833 h 16.96508 q 2.59292,0 3.48191,-1.037166 0.889,-1.037166 0.889,-2.741082 0,-2.666998 -0.96308,-4.593164 -0.889,-1.926166 -2.667,-2.889249 -1.70391,-1.037166 -4.07458,-1.037166 -2.44475,0 -4.81541,1.481666 -2.37067,1.481666 -3.85233,4.815414 -1.48167,3.259665 -1.48167,8.667746 0,4.593165 1.48167,7.85283 1.48166,3.185582 4.14866,4.889502 2.74108,1.62983 6.29708,1.62983 3.48192,0 6.00075,-1.25942 2.59291,-1.25941 4.59316,-3.70416 l 1.3335,0.96308 q -1.3335,2.667 -3.25966,4.51908 -1.92617,1.85208 -4.445,2.88925 -2.44475,0.96308 -5.7785,0.96308 z m 17.20851,-0.96308 v -2.07433 l 7.85283,-1.25942 h 1.55575 l 7.85283,1.25942 v 2.07433 z m 5.55625,0 q 0.14817,-2.2225 0.14817,-4.8895 0.0741,-2.74108 0.0741,-5.482162 0.0741,-2.741082 0.0741,-5.259914 V 59.512723 l -6.00074,-0.963083 v -2.000249 l 11.11249,-3.111498 0.889,0.592666 -0.29633,11.482911 v 27.262654 q 0,2.518832 0,5.259914 0.0741,2.741082 0.0741,5.482162 0.0741,2.667 0.14817,4.8895 z m 15.43049,0 v -2.07433 l 7.70466,-1.25942 h 1.55575 l 7.26016,1.25942 v 2.07433 z m 5.334,0 q 0.0741,-1.70392 0.0741,-4.445 0.0741,-2.81516 0.0741,-5.778496 0.0741,-3.037415 0.0741,-5.40808 v -3.407832 q 0,-3.111498 -0.0741,-5.185831 0,-2.074332 -0.14816,-4.296831 L 337.391,78.922547 v -1.926166 l 11.03841,-4.000498 0.889,0.66675 -0.22225,9.778995 v 9.334496 q 0,2.370665 0,5.40808 0.0741,2.963336 0.0741,5.778496 0.0741,2.74108 0.14816,4.445 z m 2.81516,-43.042396 q -1.92616,0 -3.25966,-1.185333 -1.3335,-1.259416 -1.3335,-3.259665 0,-1.926166 1.3335,-3.111499 1.3335,-1.259416 3.25966,-1.259416 1.92617,0 3.18558,1.259416 1.3335,1.185333 1.3335,3.111499 0,2.000249 -1.3335,3.259665 -1.25941,1.185333 -3.18558,1.185333 z m 31.35836,61.415056 v -2.07433 l 8.59366,-1.25942 h 1.55575 l 7.85283,1.25942 v 2.07433 z m -4.0005,-17.40958 q -4.14867,0 -7.40833,-2.14841 -3.25967,-2.14842 -5.11175,-6.07483 -1.85208,-3.926418 -1.85208,-9.482666 0,-5.704414 2.00025,-9.927162 2.00025,-4.222748 5.40808,-6.445247 3.48191,-2.296582 7.63058,-2.296582 1.92616,0 3.77825,0.592667 1.92616,0.592666 3.70416,2.074332 1.778,1.407583 3.40783,3.778248 h 0.96309 l -0.66675,2.741082 q -3.03742,-3.185582 -5.334,-4.370914 -2.2225,-1.185333 -4.74133,-1.185333 -2.74108,0 -5.03767,1.629832 -2.29658,1.55575 -3.70416,4.889498 -1.3335,3.259665 -1.3335,8.371413 0,4.815414 1.25942,8.000996 1.33349,3.185586 3.63008,4.741326 2.29658,1.48167 5.25991,1.48167 2.88925,0 5.11175,-1.62983 2.29658,-1.62983 4.59316,-4.741333 l 0.59267,2.741083 h -0.74083 q -1.40759,2.29658 -3.1115,3.92641 -1.70392,1.62984 -3.77825,2.44475 -2.00025,0.889 -4.51908,0.889 z m 10.29758,17.40958 q 0.14816,-2.29658 0.14816,-5.03767 0.0741,-2.667 0.0741,-5.48216 0.0741,-2.74108 0.0741,-5.25991 v -8.29733 l -0.14817,-0.74084 V 78.700297 78.552131 l 4.96358,-5.482164 1.03717,0.592666 -0.29633,9.334495 v 28.003492 q 0,2.51883 0,5.25991 0.0741,2.81516 0.14816,5.48216 0.0741,2.74109 0.14817,5.03767 z"
+       id="text3"
+       inkscape:label="heimeliq"
+       aria-label="heimeliq" /></g><g
      inkscape:groupmode="layer"
      id="layer4"
      inkscape:label="Bildmarke"
