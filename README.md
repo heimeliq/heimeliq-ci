@@ -36,9 +36,9 @@ Drei Räume, in denen heimeliq fotografiert wird:
 
 Tageslicht, keine Filter, keine künstliche Sättigung. Keine gestylten Wohnzimmer, keine Stockfotos, keine Models. Reale Aufstellungsorte bei Kunden (mit Einverständnis) bevorzugt. KI-Bilder nur für neutrale Kontextandeutung, nie für inszenierte Räume.
 
-## Wald-Texte
+## Produktname
 
-Jedes Möbel trägt den Namen eines real existierenden Waldes. Wald-Texte sind nüchtern: Name, Region, kurzer Hinweis. Ohne Drohung, ohne Versprechen, ohne Pathos. Wer mehr wissen will, googelt selbst.
+Jedes Produkt gehört zu einer Serie (bisher gehriq und massiq, weitere folgen) und trägt als Namen den Typ, der beschreibt, was das Produkt ist (z. B. Sideboard, Bilderrahmen, Tisch). Der Produktname lautet immer `<serie>-<typ>`, z. B. `gehriq-sideboard`.
 
 ## Code als Garantie, nicht als Produkt
 
