@@ -19,7 +19,7 @@ Ruhig, konkret, gelegentlich warm. Zeigen statt behaupten: konkrete Materialanga
 ### Drei Register
 
 - **Dokumentation** (Repo, Stückliste, Bauanleitung): sachlich, vollständig, im Stil der Fachzeitschrift Holzwerken.
-- **Werkstatt** (Website, Produktseiten, Wald-Texte): etwas wärmer, dänisch-ruhig, im Stil von Ariake/Karimoku.
+- **Werkstatt** (Website, Produktseiten): etwas wärmer, dänisch-ruhig, im Stil von Ariake/Karimoku.
 - **Formaler Schriftverkehr** (Bestellung, Rechnung, AGB): sachlich-höflich.
 
 ### Ansprache
@@ -58,7 +58,7 @@ Jemand, der gut baut, alles aufschreibt, wenig sagt — und das, was er sagt, st
 
 | Schrift | Funktion | Quelle |
 |---|---|---|
-| Source Serif 4 | Fließtext, Überschriften, Werkstatt-Erzählung, Produkttexte, Wald-Texte. Die Marke spricht in dieser Schrift. Italic für Akzente (Region-Angaben, Zitate). Schnitte 400/500, bei großen Headlines ggf. 500/600. | [adobe-fonts/source-serif](https://github.com/adobe-fonts/source-serif/releases) |
+| Source Serif 4 | Fließtext, Überschriften, Werkstatt-Erzählung, Produkttexte. Die Marke spricht in dieser Schrift. Italic für Akzente (Region-Angaben, Zitate). Schnitte 400/500, bei großen Headlines ggf. 500/600. | [adobe-fonts/source-serif](https://github.com/adobe-fonts/source-serif/releases) |
 | IBM Plex Sans | Navigation, UI-Elemente, Buttons, kleine Hilfstexte, Kategorie-Labels. Tritt dezent zurück. | [IBM/plex](https://github.com/IBM/plex/releases) |
 | IBM Plex Mono | IDs (S001, E002), Versionsnummern, Dateinamen, Repo-Links, Stücklisten, Code-Blöcke. Die Code-Hälfte der Marke, sichtbar gemacht. | [IBM/plex](https://github.com/IBM/plex/releases) |
 
