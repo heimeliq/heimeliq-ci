@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  heimeliq QR-Code rund — © Bastian Menningen
+  Inhalt: https://heimeliq.de
+  Der Name "heimeliq" und das heimeliq-Logo sind geschützt
+  (Urheberrecht § 2 UrhG, Unternehmenskennzeichen § 5 MarkenG, UWG § 4).
+  Nutzung nur gemäß Marken-Nutzungsrichtlinie:
+  https://github.com/heimeliq/heimeliq-ci/blob/main/TRADEMARK.md
+  Kontakt: info@heimeliq.de
+-->
+<svg
+   width="46mm" height="46mm" viewBox="0 0 46 46" version="1.1"
+   id="heimeliq-qr-rund-46mm"
+   sodipodi:docname="heimeliq-qr-rund-46mm.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg">
+  <title id="title-trademark">heimeliq QR-Code rund</title>
+  <desc id="desc-trademark">QR-Code mit https://heimeliq.de. Der Name "heimeliq" und das Logo sind geschützt (Urheberrecht, Unternehmenskennzeichen, UWG). Nutzung gemäß Marken-Nutzungsrichtlinie: https://github.com/heimeliq/heimeliq-ci/blob/main/TRADEMARK.md — Kontakt: info@heimeliq.de</desc>
+  <metadata id="metadata-trademark">
+    <rdf:RDF
+       xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+       xmlns:cc="http://creativecommons.org/ns#"
+       xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <cc:Work rdf:about="">
+        <dc:title>heimeliq QR-Code</dc:title>
+        <dc:creator><cc:Agent><dc:title>Bastian Menningen</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>heimeliq</dc:title></cc:Agent></dc:publisher>
+        <dc:rights><cc:Agent><dc:title>© Bastian Menningen. Name "heimeliq" und heimeliq-Logo sind geschützt (Urheberrecht, Unternehmenskennzeichen, UWG). Nutzung gemäß Marken-Nutzungsrichtlinie (TRADEMARK.md). Kontakt: info@heimeliq.de</dc:title></cc:Agent></dc:rights>
+        <dc:source>https://github.com/heimeliq/heimeliq-ci</dc:source>
+        <dc:relation>https://github.com/heimeliq/heimeliq-ci/blob/main/TRADEMARK.md</dc:relation>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview id="namedview1" pagecolor="#ffffff" inkscape:document-units="mm" />
+  <g inkscape:groupmode="layer" id="layer-background" inkscape:label="Hintergrund">
+    <circle id="paper" cx="23" cy="23" r="23" style="fill:#f5f1e8" />
+  </g>
+  <g inkscape:groupmode="layer" id="layer-qr" inkscape:label="QR-Code" transform="translate(9.225 9.225) scale(0.95)">
+    <path id="qr-modules" style="fill:#3D4A3B;stroke:none" shape-rendering="crispEdges"
+       d="M0 0h7v1h-7zM8 0h1v1h-1zM10 0h2v1h-2zM13 0h1v1h-1zM15 0h3v1h-3zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h1v1h-1zM13 1h1v1h-1zM16 1h1v1h-1zM18 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h2v1h-2zM11 2h3v1h-3zM15 2h2v1h-2zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h1v1h-1zM16 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM16 4h5v1h-5zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM15 5h3v1h-3zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h2v1h-2zM15 7h1v1h-1zM17 7h2v1h-2zM20 7h1v1h-1zM2 8h3v1h-3zM6 8h1v1h-1zM8 8h1v1h-1zM12 8h3v1h-3zM16 8h1v1h-1zM21 8h3v1h-3zM26 8h3v1h-3zM2 9h1v1h-1zM4 9h1v1h-1zM11 9h1v1h-1zM13 9h4v1h-4zM18 9h1v1h-1zM20 9h7v1h-7zM28 9h1v1h-1zM1 10h1v1h-1zM3 10h1v1h-1zM6 10h1v1h-1zM8 10h2v1h-2zM19 10h1v1h-1zM21 10h2v1h-2zM24 10h1v1h-1zM0 11h2v1h-2zM3 11h1v1h-1zM8 11h1v1h-1zM19 11h7v1h-7zM27 11h1v1h-1zM3 12h4v1h-4zM19 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM26 12h3v1h-3zM0 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM19 13h4v1h-4zM24 13h2v1h-2zM27 13h2v1h-2zM1 14h4v1h-4zM6 14h2v1h-2zM9 14h1v1h-1zM23 14h1v1h-1zM3 15h1v1h-1zM8 15h1v1h-1zM24 15h2v1h-2zM4 16h1v1h-1zM6 16h2v1h-2zM19 16h3v1h-3zM25 16h2v1h-2zM0 17h1v1h-1zM3 17h3v1h-3zM8 17h2v1h-2zM21 17h1v1h-1zM23 17h2v1h-2zM26 17h3v1h-3zM0 18h1v1h-1zM3 18h1v1h-1zM6 18h1v1h-1zM8 18h2v1h-2zM20 18h1v1h-1zM22 18h1v1h-1zM25 18h1v1h-1zM0 19h1v1h-1zM2 19h1v1h-1zM8 19h1v1h-1zM10 19h4v1h-4zM16 19h3v1h-3zM22 19h2v1h-2zM25 19h1v1h-1zM28 19h1v1h-1zM0 20h1v1h-1zM4 20h1v1h-1zM6 20h3v1h-3zM10 20h4v1h-4zM15 20h1v1h-1zM20 20h8v1h-8zM8 21h1v1h-1zM12 21h2v1h-2zM15 21h4v1h-4zM20 21h1v1h-1zM24 21h2v1h-2zM27 21h2v1h-2zM0 22h7v1h-7zM9 22h1v1h-1zM12 22h1v1h-1zM14 22h2v1h-2zM17 22h4v1h-4zM22 22h1v1h-1zM24 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM11 23h3v1h-3zM15 23h1v1h-1zM19 23h2v1h-2zM24 23h2v1h-2zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h2v1h-2zM17 24h1v1h-1zM20 24h7v1h-7zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h1v1h-1zM12 25h2v1h-2zM16 25h1v1h-1zM19 25h3v1h-3zM23 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h2v1h-2zM12 26h1v1h-1zM16 26h10v1h-10zM27 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM11 27h1v1h-1zM14 27h3v1h-3zM18 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM27 27h1v1h-1zM0 28h7v1h-7zM9 28h2v1h-2zM14 28h3v1h-3zM18 28h5v1h-5zM24 28h1v1h-1zM26 28h1v1h-1z" />
+  </g>
+  <g inkscape:groupmode="layer" id="layer-logo" inkscape:label="Logo" transform="translate(9.225 9.225) scale(0.95)">
+    <g id="logo-icon" transform="translate(10 10) scale(0.09)">
+  <g
+     id="layer5"
+     inkscape:label="Hintergrund">
+    <rect
+       style="fill:#f5f1e8;stroke-width:3.48216;stroke-dasharray:none;paint-order:markers stroke fill;fill-opacity:1"
+       id="rect2"
+       width="100"
+       height="100"
+       x="0"
+       y="0"
+       ry="0.61224484"
+       inkscape:label="Papier" />
+  </g>
+  <g
+     id="layer-shelf"
+     inkscape:label="Regal">
+    <line
+       x1="15"
+       y1="20"
+       x2="85"
+       y2="20"
+       id="shelf-top"
+       style="fill:none;stroke:#3D4A3B;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round" />
+    <line
+       x1="15"
+       y1="80"
+       x2="85"
+       y2="80"
+       id="shelf-bottom"
+       style="fill:none;stroke:#3D4A3B;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round" />
+    <line
+       x1="18"
+       y1="15"
+       x2="18"
+       y2="85"
+       id="shelf-left"
+       style="fill:none;stroke:#3D4A3B;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round" />
+    <line
+       x1="82"
+       y1="15"
+       x2="82"
+       y2="85"
+       id="shelf-right"
+       style="fill:none;stroke:#3D4A3B;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round" />
+  </g>
+  <g
+     id="layer-books-standing"
+     inkscape:label="Stehende Buecher">
+    <rect
+       x="26"
+       y="36"
+       width="12.451327"
+       height="43.823009"
+       id="book-1"
+       style="fill:none;stroke:#3D4A3B;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round" />
+    <rect
+       x="39.199116"
+       y="26.707964"
+       width="9"
+       height="53.292038"
+       id="book-2"
+       style="fill:none;stroke:#3D4A3B;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round" />
+    <rect
+       x="48.987988"
+       y="46.755447"
+       width="11.628181"
+       height="33.236961"
+       id="book-3"
+       style="fill:none;stroke:#3D4A3B;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round" />
+  </g>
+  <g
+     id="layer-book-leaning"
+     inkscape:label="Lehnendes Buch">
+    
+    <rect
+       x="57.401867"
+       y="40.587341"
+       width="7.1605973"
+       height="48.399521"
+       id="rect1"
+       transform="rotate(-8.1210593)"
+       inkscape:label="book-leaning"
+       style="fill:none;stroke:#3D4A3B;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round" />
+  </g>
+    </g>
+  </g>
+</svg>
