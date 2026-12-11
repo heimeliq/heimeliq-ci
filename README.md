@@ -6,11 +6,28 @@ Corporate Identity von heimeliq. Schriften, Farben, Logo, Sprachregeln. Alles, w
 
 heimeliq ist ein Open-Source-Möbelprojekt im ländlichen Raum. Möbel werden aus regionalen Naturmaterialien gebaut, vollständig dokumentiert und unter CERN-OHL-S-2.0 als Open-Source-Hardware veröffentlicht. Dieses Repository enthält die Markenidentität: nicht die Möbel selbst, sondern die Sprache, die Bilder und die Zeichen, mit denen die Marke auftritt.
 
+Das „iq" am Ende steht für „unique". heimeliq verkauft Möbel auf Bestellung (Auftragsfertigung) im DACH-Raum, regelbesteuert.
+
+**Claim:** "Lass uns Dein Möbel bauen" oder "freie Möbel fürs Leben"
+
 ---
 
 ## Positionierung
 
-Ländliche Werkstatt mit guter Dokumentation.
+Ländliche Werkstatt mit umfangreicher Dokumentation.
+
+- 3D-Modelle
+- Stücklisten
+- Bauanleitungen
+
+## Reihen
+
+- **massiq** – Massivmöbel
+- **gehriq** – Gehrungsverbindungen
+- **keiliq** – French Cleat und Keilsysteme
+- **workaholiq** – Betriebs- und Werkstattmöbel
+
+Jedes Möbel oder Accessoire gehört zu genau einer Reihe. Jede Reihe bekommt auf der Website eine eigene Markenseite mit Geschichte und Konzept.
 
 ## Tonalität
 
@@ -40,9 +57,9 @@ Tageslicht, keine Filter, keine künstliche Sättigung. Keine gestylten Wohnzimm
 
 Jedes Produkt gehört zu einer Serie (bisher gehriq und massiq, weitere folgen) und trägt als Namen den Typ, der beschreibt, was das Produkt ist (z. B. Sideboard, Bilderrahmen, Tisch). Der Produktname lautet immer `<serie>-<typ>`, z. B. `gehriq-sideboard`.
 
-## Code als Garantie, nicht als Produkt
+## Dokumentation als Garantie, nicht als Produkt
 
-Open Source bedeutet, dass jedes Möbel reparierbar und rekonstruierbar bleibt. Der Code ist dezent sichtbar (Monospace für IDs, Versionsnummern, Repo-Links), aber nicht im Logo. Sprachfiguren aus der Softwarewelt nur, wo sie inhaltlich tragen.
+Open Source bedeutet, dass jedes Möbel reparierbar und rekonstruierbar bleibt. Der Code-Teil einer Dokumentation ist dezent sichtbar (Monospace für IDs, Versionsnummern, Repo-Links), aber nicht im Logo. Sprachfiguren aus der Softwarewelt nur, wo sie inhaltlich tragen.
 
 ## Video (YouTube)
 
@@ -50,7 +67,7 @@ O-Ton-Hintergrundgeräusche, nachvertonte Stimme, präzise und kurz. Hände und 
 
 ## Persönlichkeit
 
-Jemand, der gut baut, alles aufschreibt, wenig sagt — und das, was er sagt, stimmt. Erklärt, wenn gefragt. Hat Meinungen, drängt sie nicht auf.
+Jemand, der gerne mit Holz arbeitet, alles aufschreibt, wenig sagt — und das, was er sagt, stimmt. Erklärt, wenn gefragt. Hat Meinungen, drängt sie nicht auf.
 
 ---
 
