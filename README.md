@@ -4,7 +4,7 @@
 
 Corporate Identity von heimeliq. Schriften, Farben, Logo, Sprachregeln. Alles, was die Marke ausmacht, in einem Repository.
 
-heimeliq ist ein Open-Source-Möbelprojekt im ländlichen Raum. Möbel werden aus regionalen Naturmaterialien gebaut, vollständig dokumentiert und unter CERN-OHL-S-2.0 als Open-Source-Hardware veröffentlicht. Dieses Repository enthält die Markenidentität: nicht die Möbel selbst, sondern die Sprache, die Bilder und die Zeichen, mit denen die Marke auftritt.
+heimeliq ist ein Open-Source-Möbelprojekt im ländlichen Raum. Möbel werden aus regionalen Naturmaterialien gebaut, vollständig dokumentiert und unter CERN-OHL-W-2.0 als Open-Source-Hardware veröffentlicht. Dieses Repository enthält die Markenidentität: nicht die Möbel selbst, sondern die Sprache, die Bilder und die Zeichen, mit denen die Marke auftritt.
 
 Das „iq" am Ende steht für „unique". heimeliq verkauft Möbel auf Bestellung (Auftragsfertigung) im DACH-Raum, regelbesteuert.
 
