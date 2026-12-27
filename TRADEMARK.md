@@ -15,7 +15,7 @@ Der Code, die Texte und die Möbel-Dokumentation von heimeliq sind Open Source. 
 - Ein Link auf heimeliq.de mit dem heimeliq-Schriftzug als Linktext oder dem Logo als Linkbild.
 - Akademische, journalistische oder dokumentarische Verwendung.
 
-**Möbel nach heimeliq-Plänen bauen.** Die Möbel-Repositories stehen unter CERN-OHL-S-2.0. Du darfst sie für dich, für Kunden, für Freunde bauen — auch kommerziell. Du darfst dabei sagen, dass das Möbel nach einem heimeliq-Plan gebaut wurde.
+**Möbel nach heimeliq-Plänen bauen.** Die Möbel-Repositories stehen unter CERN-OHL-W-2.0. Du darfst sie für dich, für Kunden, für Freunde bauen — auch kommerziell. Du darfst dabei sagen, dass das Möbel nach einem heimeliq-Plan gebaut wurde.
 
 **Das Logo unverändert in originaler Form** zeigen, wenn du auf heimeliq verweist.
 
